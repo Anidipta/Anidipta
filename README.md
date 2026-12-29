@@ -3,7 +3,7 @@
 <p align="center"><strong>Efficient AI · AI Safety · Computer Vision · Earth Observation</strong></p>
 
 <p align="center">
-  <a href="https://scholar.google.com/scholar?q=author%3A%22Anidipta+Pal%22"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=bDVmbFoAAAAJ&hl=en&oi=ao"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
   <a href="https://orcid.org/0009-0004-6235-1153"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-557D17?style=flat-square&logo=orcid&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/anidipta-pal"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
   <a href="mailto:anidiptapal@gmail.com"><img alt="anidiptapal@gmail.com" src="https://img.shields.io/badge/anidiptapal%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white"></a>
