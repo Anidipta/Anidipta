@@ -9,11 +9,20 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-heig
 
 .sub{background:#063f3b;color:white;padding:58px 0}.sub h1{font-size:clamp(50px,6vw,82px);margin:0 0 18px}.sub p{max-width:670px;color:#d5eae5;font-size:18px}
 .hero .mail{color:#acffdf;display:inline-block;margin-top:16px}.hero h1{max-width:67%}
-.row .thumb{display:block;width:104px;margin-top:16px;border:1px solid #aec9c3}
-.row .thumb img{width:100%;display:block}.thumb:hover{outline:2px solid teal}
+
+
 .section h2:not(:first-child){margin-top:38px}.row .summary{color:#102f2d}
 .pdf{width:100%;height:82vh;border:1px solid #bacbc7;background:white}
 .year{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:28px}.section .year h2{margin:0}.year a{font-weight:bold;color:#006754}
 .hero canvas{mask-image:linear-gradient(90deg,transparent 6%,#000 53%)}
 @media(max-width:930px){header{height:auto;flex-direction:column;padding:18px 0;gap:14px}nav{flex-wrap:wrap;justify-content:center;gap:8px 20px}.hero h1{max-width:none}}
-@media(max-width:680px){.hero canvas{mask-image:linear-gradient(transparent,#000 32%)}.row .thumb{float:right;width:70px;margin:0 0 10px 12px}.year{align-items:start;flex-direction:column}.section .year h2{font-size:36px}.actions{flex-wrap:wrap}.section{clear:both}.hero .wrap{padding-bottom:180px}.pdf{height:66vh}}
+@media(max-width:680px){.hero canvas{mask-image:linear-gradient(transparent,#000 32%)}.year{align-items:start;flex-direction:column}.section .year h2{font-size:36px}.actions{flex-wrap:wrap}.section{clear:both}.hero .wrap{padding-bottom:180px}.pdf{height:66vh}}
+
+.publication{grid-template-columns:minmax(250px,36%) 1fr;gap:clamp(24px,4vw,54px);align-items:center;padding:36px 0}
+.publication figure{margin:0;min-width:0}
+.publication h3{margin-top:9px}
+.preview{display:block;background:white;padding:9px;border:1px solid #c6d9d3;border-radius:10px;cursor:zoom-in}
+.preview:hover,.preview:focus-visible{border-color:#087766;box-shadow:0 5px 16px #073a3312}
+.preview img{width:100%;height:auto;display:block}
+.publication figcaption{font:14px/1.4 Arial,sans-serif;color:#48625e;margin-top:8px}
+@media(max-width:760px){.publication{display:flex;flex-direction:column-reverse;align-items:stretch;gap:20px;padding:28px 0}.publication figure{max-width:500px}}
