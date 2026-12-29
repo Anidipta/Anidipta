@@ -1,114 +1,67 @@
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Anidipta&style=for-the-badge&color=blue" alt="Profile Views" />
-</div>
+<h1 align="center">Anidipta Pal</h1>
 
-# Anidipta Pal
+<p align="center"><strong>Efficient AI · AI Safety · Computer Vision · Earth Observation</strong></p>
 
-## CV Researcher · Geospatial AI · Vision-Language Models · AI Safety & Alignment
+<p align="center">
+  <a href="https://scholar.google.com/scholar?q=author%3A%22Anidipta+Pal%22"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
+  <a href="https://orcid.org/0009-0004-6235-1153"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-557D17?style=flat-square&logo=orcid&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/anidipta-pal"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+  <a href="mailto:anidiptapal@gmail.com"><img alt="anidiptapal@gmail.com" src="https://img.shields.io/badge/anidiptapal%40gmail.com-333333?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
-<div align="center">
-  <a href="https://anidiptapal.github.io/"><img src="https://img.shields.io/badge/Website-anidiptapal.github.io-blue?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/anidipta"><img src="https://img.shields.io/badge/LinkedIn-Anidipta--Pal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:anidiptapal@gmail.com"><img src="https://img.shields.io/badge/Email-anidiptapal%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</div>
+I’m a final-year B.Tech student in Computer Science and Engineering (AI & ML) at [Heritage Institute of Technology](https://www.heritageit.edu/), graduating in June 2027. My CGPA through Semester 6 is **9.06/10**.
 
----
+I study how models behave when their assumptions break. Can a forecasting model forget a misleading correlation without losing useful information? Can a language model turn a scenario into a simulation that preserves what each agent knows and can do?
 
-## 🎓 About Me
+## Research highlights
 
-I'm an AI & ML researcher and undergraduate student in Computer Science & Engineering (AI & ML) at [Heritage Institute of Technology, Kolkata](https://www.heritageit.edu/) (CGPA: 9.1/10.0). My work spans **Geospatial AI**, **Computer Vision**, **AI Safety & Alignment**, and **SSMs**.
+- **State-space unlearning** · I developed a Mamba-based method for updating land surface forecasts. Across three datasets, full retraining used **8.4× as much GPU compute** per request. The increase in clean-domain RMSE was at most **4.2%**. [Paper](https://arxiv.org/abs/2610.02248) · [Code](https://github.com/Anidipta/SSU-LSF)
+- **Multi-agent world models** · At PRISM AI Safety, I helped build a benchmark spanning 44 scenarios. Of 135 generated games we evaluated, **134 passed mechanical checks**, yet **only 28 matched the reference structure**. I’m interested in which differences change agent decisions. [Paper](https://arxiv.org/abs/2611.14419)
+- **Vision beyond the lab** · At IIT Mandi, I designed a benchmark for plant disease recognition across laboratory and field images. I aligned class labels and kept duplicate images in the same split to reduce leakage.
 
-Currently, I serve as an **AI Research Fellow at PRISM AI Safety** and a **Research Intern at IIT Mandi**, focusing on formal world models for safe AI agents and mitigating the lab-to-field generalization gap in computer vision.
+## Publications and preprints
 
----
+| Venue | Work |
+| --- | --- |
+| **NeurIPS-W '26** | [State-Space Unlearning for Non-Stationary Bias in Land Surface Forecasting](https://arxiv.org/abs/2610.02248) |
+| **NeurIPS-W '26** | [Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning](https://arxiv.org/abs/2611.14419) |
+| **IEEE MIGARS '26** | [Zero-Shot Air-Pocket Void Detection in Mudslide UAV Imagery](https://doi.org/10.1109/MIGARS72065.2026.11689286) |
+| **arXiv '26** | [Jailbreaks Are Global or Regional?](https://arxiv.org/abs/2611.28174) |
+| **CVIP '25** | [Res-GeoAI: Satellite-to-Drone Flood Detection and Victim Localization](https://www.researchgate.net/publication/403800239) |
+| **ICAA '25** | [Integrating AI, IoT, and Drones for Sustainable Apple Orchard Monitoring in Society 5.0](https://doi.org/10.1007/978-3-031-84543-7_28) |
+| **ICAA '25** | [AI-Driven Monitoring System for Detecting People Using Mobile Phones in Restricted Zones](https://doi.org/10.1007/978-3-031-84543-7_12) |
 
-## 🔬 What I'm Working On
+## Selected experience
 
-- **Formal World Models & AI Safety**: Designing safe-by-design AI agents using LLM prompt engineering, stochastic game hierarchies, and empowerment-based safety evaluations.
-- **Geospatial AI & Remote Sensing**: Building dual-modality (satellite-to-drone) architectures, zero-shot void detection in UAV imagery, and river/oceanic plastic debris tracking.
+| Team | Role | Research focus |
+| --- | --- | --- |
+| PRISM AI Safety | AI Safety Research Fellow | Partially observable stochastic games and LLM evaluation |
+| IIT Mandi · SCeNe Lab | Research Intern | Lab-to-field generalization in plant disease recognition |
+| IIT Jodhpur | Research Intern | Memory-efficient zero-shot segmentation and unknown-class rejection |
+| HEVA AI Research Labs | AI Research Intern | Spectral state-space models and recurrent spatial memory |
+| NIT Rourkela | Research Intern | Bayesian CNNs for leukemia subtype classification |
+| Omdena | Machine Learning Engineer | Crop yield forecasting and aerial image segmentation |
 
----
+## Projects
 
-## 📄 Recent Publications
+- [Res-GeoAI](https://github.com/Anidipta/Res-Geo-AI) combines satellite flood mapping with drone imagery to locate people in affected areas.
+- [Satellite Plastic Debris Tracker](https://github.com/Anidipta/TriesteItalyChapter_PlasticDebrisDetection) uses Sentinel-2 imagery to monitor marine plastic debris in the Mediterranean.
+- [Ganges River Plastic Interceptor](https://github.com/Anidipta/JaipurIndia_GangesRiverPlasticInterceptor) brings a collection of over 10,000 images into a Streamlit app for monitoring river pollution.
+- [Air Quality Forecasting](https://github.com/Anidipta/Air_Quality_Deployment) provides 24-hour air quality forecasts for Mexico in multiple languages.
 
-- 2 x NeurIPSw 2026
-- 1 x MIGARS 2026, CVIP 2025
-- 2 x ICAA 2025
-  
----
+**Tools I use** · Python, C++, SQL, PyTorch, TensorFlow, Hugging Face Transformers, OpenCV, GeoPandas, Rasterio, Google Earth Engine, Docker and FastAPI.
 
-## 🏛️ Research & Industry Experience
+## Academic service
 
-| Organization / Institution | Role | Key Focus & Achievements |
-| :--- | :--- | :--- |
-| **PRISM AI Safety** (California) | AI Research Fellow | Formal world models, LLM safety alignment, stochastic game hierarchies |
-| **IIT Mandi** (SCeNe Lab) | Research Intern | Lab-to-field generalization benchmark framework, deduplication-aware splitting |
-| **HEVA AI Research Labs** | AI Research Intern | Recurrent spatial memory architectures, spectral SSMs for frequency-domain vision |
-| **Omdena** (Remote) | Machine Learning Engineer | Agentic Mental Health Chatbots (LangChain), 3D segmentation (+11.25% mIoU boost) |
+**Journal reviewer** · IEEE Transactions on Geoscience and Remote Sensing (TGRS) and IEEE Geoscience and Remote Sensing Letters (GRSL).
 
----
+**Conference and workshop reviewer** · IEEE ICASSP, ICVGIP, MINDS and NeurIPS workshops.
 
-## 🚀 Key Projects
+## Selected awards
 
-- **Agentic Mental Health Chatbot**: LangChain & LangGraph workflow with LLM-as-a-Judge validation for tailored support.
-- **Pragati Aid**: Decentralized disaster resilience platform integrating satellite imagery models with transparent relief funding.
-- **Satellite Plastic Debris Tracker**: High-resolution Sentinel-2 satellite imagery pipeline for tracking marine plastic pollution in the Mediterranean.
-- **Clean (Smart AQI Navigation)**: Route optimization platform integrating real-time air quality data for healthy commuting.
-- **AgroConnect**: Secure AI-powered agricultural trading platform empowering local farmers.
+- **Joint first place** · MachineHack Video Frame Sorting Hackathon
+- **Fourth place** · IEEE AI4Earth Challenge, IEEE MIGARS
+- **Bounty winner** · Eolas × Algo Agent Skills Hackathon
+- **Top 50 finalist** · ISRO SIF Space Hackathon
 
----
-
-## 🛠️ Languages and Tools
-
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Languages** | `Python` `C/C++` `SQL` |
-| **AI / ML & Deep Learning** | `PyTorch` `TensorFlow` `LangChain` `LangGraph` `HuggingFace` `OpenCV` `YOLO` `Pandas` |
-| **Geospatial AI** | `GeoPandas` `Rasterio` `Google Earth Engine` `QGIS` `LiDAR` |
-| **MLOps & Infrastructure** | `Docker` `Kubernetes` `Apache Kafka` `FastAPI` `Flask` `REST APIs` |
-| **Databases** | `PostgreSQL` `MySQL` `MongoDB` `Firebase` `SQLite` |
-| **Visualization & BI** | `Plotly` `Power BI` `Looker Studio` `Streamlit` |
-
----
-
-## 🏆 Achievements & Awards
-
-- 🥇 **Bounty Winner**: Eolas × Algo Agent Skills Hackathon
-- 🥇 **Joint 1st Place**: Video Frame Sorting Hackathon, MachineHack (VizSpark'24, Bangalore)
-- 🏅 **Top 50 Finalist**: SIF Space Hackathon, ISRO (Faridabad)
-- 🏅 **Semi-Finalist**: IEEE Bengaluru Mobility Challenge 2024
-
----
-
-## 🌐 Academic Service & Reviewing
-
--  **Peer Reviewer**: IEEE ICASSP 2027 (IEEE Signal Processing Society)
--  **Peer Reviewer**: IEEE Transactions on Geoscience and Remote Sensing (TGRS)
--  **Peer Reviewer**: ICVGIP 2026, NeurIPSw (GlobalSouthAI, NEmo, TAE) 2026
--  **Peer Reviewer**: IEEE ICASSP 2026 (IEEE Signal Processing Society)
-
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anidipta&theme=nightowl" width="48%" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Anidipta&theme=nightowl" width="48%" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=Anidipta&theme=radical" alt="GitHub Trophies" />
-</div>
-
----
-
-## 📬 Get in Touch
-
-- 💼 LinkedIn: [in/anidipta](https://linkedin.com/in/anidipta)
-- 📧 Email: [anidiptapal@gmail.com](mailto:anidiptapal@gmail.com)
-- 📄 Resume: [Download CV](https://anidiptapal.github.io/)
-
-*Open to research collaborations in Geospatial AI, Vision-Language Models, and AI Safety.*
+I’m open to research collaborations on efficient learning, multi-agent safety and vision for environmental monitoring. [Email me](mailto:anidiptapal@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/anidipta-pal).
